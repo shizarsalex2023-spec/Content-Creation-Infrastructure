@@ -1,0 +1,18 @@
+# المكتبات الاختيارية للقوالب.
+# مش لازم تثبّت كل حاجة. ثبّت اللي محتاجه بس:
+#     pip install -r Templates/requirements-optional.txt
+#
+# القوالب 00 و 01 و 03 و 07 مش محتاجة أي حاجة من دي (بايثون + FFmpeg بس).
+
+faster-whisper   # 04_transcribe_srt.py
+pysubs2          # 05_subtitle_style.py
+pillow           # 06_title_cards.py
+rembg            # 08_remove_background.py
+onnxruntime      # 08_remove_background.py
+piper-tts        # 02_tts_piper.py
+ddgs             # بحث ويب (اختياري)
+markitdown       # تحويل مستندات لنص (اختياري)
+
+# لو الجهاز مفيهوش libraqm (القالب 06 بيقولك)، ضيف دول للعربي:
+# arabic-reshaper
+# python-bidi

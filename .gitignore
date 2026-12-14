@@ -1,0 +1,53 @@
+# ===== أسرار ومفاتيح: ممنوع تترفع =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+token.txt
+*token*.json
+config.local.*
+*.secret
+
+# ===== ملفات بايثون المؤقتة =====
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== مخرجات وميديا (بنعملها كل مرة، مش بنخزنها) =====
+output/
+outputs/
+build/
+dist/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+!Templates/assets/*.png
+
+# ===== ملفات النظام =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== محررات =====
+.vscode/
+.idea/
+*.swp
